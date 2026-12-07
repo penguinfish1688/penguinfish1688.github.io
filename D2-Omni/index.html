@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="Watch D2-Omni listen, see and speak in three research demos of full-duplex audiovisual conversation.">
+  <title>D2-Omni · Audiovisual demos</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <a class="skip" href="#demos">Skip to demos</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="./" aria-label="D2-Omni home">
+        <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        D2-Omni
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#demos">Demos</a>
+        <a href="#project">Project</a>
+        <a class="code-link" href="https://github.com/penguinfish1688/6.4610-group-project">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="eyebrow">Audiovisual research demos</p>
+        <h1 id="title">D2-Omni</h1>
+      </div>
+      <div class="intro-copy">
+        <p class="subtitle">Toward a low-latency multimodal full-duplex model</p>
+        <p class="authors">Aidan Duncan, Arthur Ferencei, Cheng Kuang Chang and Emma Zheng</p>
+      </div>
+    </section>
+
+    <section id="demos" class="gallery" aria-label="Recorded demos">
+      <div class="players" id="players">
+        <article class="demo" id="jensen" aria-labelledby="jensen-title">
+          <video controls playsinline preload="metadata" poster="media/jensen.jpg" aria-label="AI parody of a call between synthetic avatars of Jensen Huang and Alice Huang">
+            <source src="media/jensen.mp4" type="video/mp4">
+            <a href="media/jensen.mp4">Open the fictional call video</a>
+          </video>
+          <div class="caption">
+            <p class="eyebrow">Fictional call · AI parody</p>
+            <h2 id="jensen-title">The black jacket</h2>
+            <p>In this fictional exchange, an avatar of Jensen Huang asks about his jacket. D2-Omni replies through an avatar of Alice Huang. Both faces and voices are synthetic.</p>
+            <details>
+              <summary>Transcript</summary>
+              <dl class="lines">
+                <dt>Caller</dt><dd>What do I wear?</dd>
+                <dt>D2-Omni</dt><dd>You are wearing a black leather jacket.</dd>
+                <dt>Caller</dt><dd>Do I look good in black jacket?</dd>
+                <dt>D2-Omni</dt><dd>Yes, you look great in the black jacket. It suits your style.</dd>
+              </dl>
+            </details>
+          </div>
+        </article>
+        <article class="demo" id="glasses" aria-labelledby="glasses-title">
+          <video controls playsinline preload="metadata" poster="media/glasses.jpg" aria-label="D2-Omni's generated avatar answers a question about eyeglasses">
+            <source src="media/glasses.mp4" type="video/mp4">
+            <a href="media/glasses.mp4">Open the glasses video</a>
+          </video>
+          <div class="caption">
+            <p class="eyebrow">QIVD · Object appearance</p>
+            <h2 id="glasses-title">The glasses frame</h2>
+            <p>A recorded caller asks D2-Omni to identify the color of their glasses. The avatar speaks the model’s answer.</p>
+            <details>
+              <summary>Spoken answer</summary>
+              <dl class="lines">
+                <dt>D2-Omni</dt><dd>The frame color of your glasses is black.</dd>
+              </dl>
+            </details>
+          </div>
+        </article>
+        <article class="demo" id="fingers" aria-labelledby="fingers-title">
+          <video controls playsinline preload="metadata" poster="media/fingers.jpg" aria-label="D2-Omni's generated avatar answers a question about a hand gesture">
+            <source src="media/fingers.mp4" type="video/mp4">
+            <a href="media/fingers.mp4">Open the hand gesture video</a>
+          </video>
+          <div class="caption">
+            <p class="eyebrow">QIVD · Gesture recognition</p>
+            <h2 id="fingers-title">Counting fingers</h2>
+            <p>A second recorded caller raises a hand. D2-Omni counts the extended fingers and answers through the avatar.</p>
+            <details>
+              <summary>Spoken answer</summary>
+              <dl class="lines">
+                <dt>D2-Omni</dt><dd>You’re holding up one finger.</dd>
+              </dl>
+            </details>
+          </div>
+        </article>
+      </div>
+
+      <aside class="playlist" aria-label="Choose a demo">
+        <h2 id="playlist-title">Demo collection</h2>
+        <nav class="choices" aria-labelledby="playlist-title">
+          <a class="choice" href="#jensen">
+            <img src="media/jensen.jpg" alt="" width="144" height="86">
+            <span><strong>The black jacket</strong><small>Fictional AI parody</small></span>
+          </a>
+          <a class="choice" href="#glasses">
+            <img src="media/glasses.jpg" alt="" width="144" height="86">
+            <span><strong>The glasses frame</strong><small>Object appearance</small></span>
+          </a>
+          <a class="choice" href="#fingers">
+            <img src="media/fingers.jpg" alt="" width="144" height="86">
+            <span><strong>Counting fingers</strong><small>Gesture recognition</small></span>
+          </a>
+        </nav>
+      </aside>
+    </section>
+
+    <section class="project" id="project" aria-labelledby="project-title">
+      <h2 id="project-title">About the project</h2>
+      <div class="project-copy">
+        <p>D2-Omni adds streaming vision to Dialogue-to-Duplex (D2), so the model can listen to speech and see the caller’s surroundings while it generates a spoken reply. LiveAvatar animates a portrait from the generated speech.</p>
+        <p>These demos use the original dialogue audio. We rendered the avatars offline to improve visual detail and keep them moving during pauses. The two QIVD clips show the generated replies. The caller recordings are available through the dataset.</p>
+        <div class="resources">
+          <a href="https://github.com/penguinfish1688/6.4610-group-project">Project code</a>
+          <a href="https://huggingface.co/penguinfish1688/D2-Omni-base_1030-experimental">Model weights</a>
+          <a href="https://github.com/Alibaba-Quark/LiveAvatar">LiveAvatar</a>
+        </div>
+      </div>
+    </section>
+    <footer class="credits">
+      <h2>Source credits</h2>
+      <p>The glasses and gesture prompts come from the <a href="https://huggingface.co/datasets/Qualcomm-AI-Research/QIVD">Qualcomm Interactive Video Dataset</a>. The reply avatar uses a <a href="https://github.com/Alibaba-Quark/LiveAvatar/blob/main/examples/fashion_blogger.jpg">LiveAvatar example portrait</a>. The fictional call uses portrait references from <a href="https://nvidianews.nvidia.com/bios/jensen-huang">NVIDIA</a> and <a href="https://www.businessinsider.com/jensen-huang-alice-huang-photos-slideshow-wechat-2026-11">CTI via Reuters TV, published by Business Insider</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>
