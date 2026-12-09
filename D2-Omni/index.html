@@ -41,13 +41,13 @@
       <div class="players" id="players">
         <article class="demo" id="jensen" aria-labelledby="jensen-title">
           <video controls playsinline preload="metadata" poster="media/jensen.jpg?v=55e07438c165" aria-label="AI parody of a call between synthetic avatars of Jensen Huang and Alice Huang">
-            <source src="media/jensen.mp4?v=55e07438c165" type="video/mp4">
-            <a href="media/jensen.mp4?v=55e07438c165">Open the fictional call video</a>
+            <source src="media/jensen.mp4?v=70702132d65c" type="video/mp4">
+            <a href="media/jensen.mp4?v=70702132d65c">Open the fictional call video</a>
           </video>
           <div class="caption">
             <p class="eyebrow">Fictional call · AI parody</p>
             <h2 id="jensen-title">The black jacket</h2>
-            <p>In this fictional exchange, an avatar of Jensen Huang asks about his jacket. D2-Omni replies through an avatar of Alice Huang. Both faces and voices are synthetic. On the model’s audio timeline, Alice starts speaking 0.74 s after the first question and 0.74 s after the second. Playback excludes GPU processing delays.</p>
+            <p>In this fictional exchange, an avatar of Jensen Huang asks about his jacket. D2-Omni replies through an avatar of Alice Huang. Both faces and voices are synthetic. Alice starts each reply 0.74 seconds after Jensen finishes speaking. We shortened the pause before his second question to 1.02 seconds. Playback excludes GPU processing delays.</p>
             <details>
               <summary>Transcript</summary>
               <dl class="lines">
@@ -68,6 +68,7 @@
             <p class="eyebrow">QIVD · Object appearance</p>
             <h2 id="glasses-title">The glasses frame</h2>
             <p>A recorded caller asks D2-Omni to identify the color of their glasses. The avatar speaks the model’s answer.</p>
+            <p><a href="https://huggingface.co/datasets/Qualcomm-AI-Research/QIVD/blob/main/videos/00000150.mp4">Watch the original glasses question on Qualcomm’s dataset page</a></p>
             <details>
               <summary>Spoken answer</summary>
               <dl class="lines">
@@ -85,6 +86,7 @@
             <p class="eyebrow">QIVD · Gesture recognition</p>
             <h2 id="fingers-title">Counting fingers</h2>
             <p>A second recorded caller raises a hand. D2-Omni counts the extended fingers and answers through the avatar.</p>
+            <p><a href="https://huggingface.co/datasets/Qualcomm-AI-Research/QIVD/blob/main/videos/00001722.mp4">Watch the original finger-counting question on Qualcomm’s dataset page</a></p>
             <details>
               <summary>Spoken answer</summary>
               <dl class="lines">
@@ -118,7 +120,7 @@
       <h2 id="project-title">About the project</h2>
       <div class="project-copy">
         <p>D2-Omni adds streaming vision to Dialogue-to-Duplex (D2), so the model can listen to speech and see the caller’s surroundings while it generates a spoken reply. LiveAvatar animates a portrait from the generated speech.</p>
-        <p>These demos use the original dialogue audio. We rendered the avatars offline to improve visual detail and keep them moving during pauses. The two QIVD clips show the generated replies. The caller recordings are available through the dataset.</p>
+        <p>These demos use the original dialogue audio. We rendered the avatars offline to improve visual detail and keep them moving during pauses. The glasses and finger-counting demos show D2-Omni’s replies. Qualcomm hosts the caller recordings under its <a href="https://huggingface.co/datasets/Qualcomm-AI-Research/QIVD/blob/main/license.pdf">research-use license</a>.</p>
         <div class="resources">
           <a href="https://github.com/penguinfish1688/6.4610-group-project">Project code</a>
           <a href="https://huggingface.co/penguinfish1688/D2-Omni-base_1030-experimental">Model weights</a>
