@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101820">
-  <meta name="description" content="Watch D2-Omni listen, see and speak in three research demos of full-duplex audiovisual conversation.">
+  <meta name="description" content="Watch a caller talk face to face with D2-Omni, then explore a fictional avatar call with Jensen Huang.">
   <title>D2-Omni · Audiovisual demos</title>
   <link rel="stylesheet" href="styles.css">
   <script defer src="gallery.js"></script>
@@ -39,6 +39,17 @@
 
     <section id="demos" class="gallery" aria-label="Recorded demos">
       <div class="players" id="players">
+        <article class="demo" id="face-to-face" aria-labelledby="face-to-face-title">
+          <video controls playsinline preload="metadata" poster="media/face-to-face.jpg" aria-label="Face-to-face webcam conversation with D2-Omni">
+            <source src="media/face-to-face.mp4" type="video/mp4">
+            <a href="media/face-to-face.mp4">Open the face-to-face demo video</a>
+          </video>
+          <div class="caption">
+            <p class="eyebrow">Webcam conversation</p>
+            <h2 id="face-to-face-title">Face to face with D2-Omni</h2>
+            <p>The caller holds up a phone, then two fingers, while talking with D2-Omni.</p>
+          </div>
+        </article>
         <article class="demo" id="jensen" aria-labelledby="jensen-title">
           <video controls playsinline preload="metadata" poster="media/jensen.jpg?v=55e07438c165" aria-label="AI parody of a call between synthetic avatars of Jensen Huang and Alice Huang">
             <source src="media/jensen.mp4?v=70702132d65c" type="video/mp4">
@@ -59,58 +70,18 @@
             </details>
           </div>
         </article>
-        <article class="demo" id="glasses" aria-labelledby="glasses-title">
-          <video controls playsinline preload="metadata" poster="media/glasses.jpg" aria-label="D2-Omni's generated avatar answers a question about eyeglasses">
-            <source src="media/glasses.mp4" type="video/mp4">
-            <a href="media/glasses.mp4">Open the glasses video</a>
-          </video>
-          <div class="caption">
-            <p class="eyebrow">QIVD · Object appearance</p>
-            <h2 id="glasses-title">The glasses frame</h2>
-            <p>A recorded caller asks D2-Omni to identify the color of their glasses. The avatar speaks the model’s answer.</p>
-            <p><a href="https://huggingface.co/datasets/Qualcomm-AI-Research/QIVD/blob/main/videos/00000150.mp4">Watch the original glasses question on Qualcomm’s dataset page</a></p>
-            <details>
-              <summary>Spoken answer</summary>
-              <dl class="lines">
-                <dt>D2-Omni</dt><dd>The frame color of your glasses is black.</dd>
-              </dl>
-            </details>
-          </div>
-        </article>
-        <article class="demo" id="fingers" aria-labelledby="fingers-title">
-          <video controls playsinline preload="metadata" poster="media/fingers.jpg" aria-label="D2-Omni's generated avatar answers a question about a hand gesture">
-            <source src="media/fingers.mp4" type="video/mp4">
-            <a href="media/fingers.mp4">Open the hand gesture video</a>
-          </video>
-          <div class="caption">
-            <p class="eyebrow">QIVD · Gesture recognition</p>
-            <h2 id="fingers-title">Counting fingers</h2>
-            <p>A second recorded caller raises a hand. D2-Omni counts the extended fingers and answers through the avatar.</p>
-            <p><a href="https://huggingface.co/datasets/Qualcomm-AI-Research/QIVD/blob/main/videos/00001722.mp4">Watch the original finger-counting question on Qualcomm’s dataset page</a></p>
-            <details>
-              <summary>Spoken answer</summary>
-              <dl class="lines">
-                <dt>D2-Omni</dt><dd>You’re holding up one finger.</dd>
-              </dl>
-            </details>
-          </div>
-        </article>
       </div>
 
       <aside class="playlist" aria-label="Choose a demo">
         <h2 id="playlist-title">Demo collection</h2>
         <nav class="choices" aria-labelledby="playlist-title">
+          <a class="choice" href="#face-to-face">
+            <img src="media/face-to-face.jpg" alt="" width="144" height="86">
+            <span><strong>Face to face with D2-Omni</strong><small>Webcam conversation</small></span>
+          </a>
           <a class="choice" href="#jensen">
             <img src="media/jensen.jpg" alt="" width="144" height="86">
             <span><strong>The black jacket</strong><small>Fictional AI parody</small></span>
-          </a>
-          <a class="choice" href="#glasses">
-            <img src="media/glasses.jpg" alt="" width="144" height="86">
-            <span><strong>The glasses frame</strong><small>Object appearance</small></span>
-          </a>
-          <a class="choice" href="#fingers">
-            <img src="media/fingers.jpg" alt="" width="144" height="86">
-            <span><strong>Counting fingers</strong><small>Gesture recognition</small></span>
           </a>
         </nav>
       </aside>
@@ -119,8 +90,8 @@
     <section class="project" id="project" aria-labelledby="project-title">
       <h2 id="project-title">About the project</h2>
       <div class="project-copy">
-        <p>D2-Omni adds streaming vision to Dialogue-to-Duplex (D2), so the model can listen to speech and see the caller’s surroundings while it generates a spoken reply. LiveAvatar animates a portrait from the generated speech.</p>
-        <p>These demos use the original dialogue audio. We rendered the avatars offline to improve visual detail and keep them moving during pauses. The glasses and finger-counting demos show D2-Omni’s replies. Qualcomm hosts the caller recordings under its <a href="https://huggingface.co/datasets/Qualcomm-AI-Research/QIVD/blob/main/license.pdf">research-use license</a>.</p>
+        <p>D2-Omni adds streaming vision to Dialogue-to-Duplex (D2), so the model can listen to speech and see the caller’s surroundings while it generates a spoken reply.</p>
+        <p>For the fictional call, we rendered the avatars offline with LiveAvatar using the original dialogue audio.</p>
         <div class="resources">
           <a href="https://github.com/penguinfish1688/6.4610-group-project">Project code</a>
           <a href="https://huggingface.co/penguinfish1688/D2-Omni-base_1030-experimental">Model weights</a>
@@ -130,7 +101,7 @@
     </section>
     <footer class="credits">
       <h2>Source credits</h2>
-      <p>The glasses and gesture prompts come from the <a href="https://huggingface.co/datasets/Qualcomm-AI-Research/QIVD">Qualcomm Interactive Video Dataset</a>. The reply avatar uses a <a href="https://github.com/Alibaba-Quark/LiveAvatar/blob/main/examples/fashion_blogger.jpg">LiveAvatar example portrait</a>. The fictional call uses portrait references from <a href="https://nvidianews.nvidia.com/bios/jensen-huang">NVIDIA</a> and <a href="https://www.businessinsider.com/jensen-huang-alice-huang-photos-slideshow-wechat-2026-11">CTI via Reuters TV, published by Business Insider</a>.</p>
+      <p>The fictional call uses portrait references from <a href="https://nvidianews.nvidia.com/bios/jensen-huang">NVIDIA</a> and <a href="https://www.businessinsider.com/jensen-huang-alice-huang-photos-slideshow-wechat-2026-11">CTI via Reuters TV, published by Business Insider</a>.</p>
     </footer>
   </main>
 </body>
